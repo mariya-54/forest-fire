@@ -44,7 +44,7 @@ The model was trained to detect:
 The dataset used for training is **D-Fire**, containing more than 21,000 images in YOLO format.
 
 
-🚀 How to Run
+## 🚀 How to Run
 1. Clone the repository
 git clone https://github.com/YOUR-USERNAME/forest-fire.git
 cd forest-fire
@@ -56,7 +56,7 @@ python app.py
 
 Open the local Flask server in your browser.
 
-📊 Applications
+## 📊 Applications
 
 This system can be used for:
 
@@ -65,7 +65,7 @@ Early fire detection
 Surveillance systems
 Disaster management
 Remote fire monitoring
-🔮 Future Improvements
+## 🔮 Future Improvements
 Integration with weather data
 Improved detection accuracy
 GPS-based fire location
@@ -73,7 +73,7 @@ Mobile application
 Cloud deployment
 Automated emergency response\
 
-👩‍💻 Developed By
+## 👩‍💻 Developed By
 Syeda Mariya
 Information Science Engineering | 2026
 
