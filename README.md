@@ -43,21 +43,8 @@ The model was trained to detect:
 
 The dataset used for training is **D-Fire**, containing more than 21,000 images in YOLO format.
 
-## 🏗️ Project Structure
 
-```text
-Wild-Fire/
-│
-├── weights/
-│   └── best.pt
-│
-├── templates/
-├── static/
-├── app.py
-├── requirements.txt
-└── README.md
-
-**## 🚀 How to Run**
+🚀 How to Run
 1. Clone the repository
 git clone https://github.com/YOUR-USERNAME/forest-fire.git
 cd forest-fire
@@ -84,9 +71,25 @@ Improved detection accuracy
 GPS-based fire location
 Mobile application
 Cloud deployment
-Automated emergency response
+Automated emergency response\
+
 👩‍💻 Developed By
-
 Syeda Mariya
-
 Information Science Engineering | 2026
+
+## 🏗️ Project Structure
+
+```text
+Wild-Fire/
+│
+├── weights/
+│   └── best.pt
+│
+├── templates/
+├── static/
+├── app.py
+├── requirements.txt
+└── README.md
+
+
+
